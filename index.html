@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Seva Sathi</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- SPLASH SCREEN -->
+
+<div id="splash-screen">
+
+  <div class="splash-bg-circle circle1"></div>
+  <div class="splash-bg-circle circle2"></div>
+
+  <div class="splash-content">
+
+    <div class="logo-wrapper">
+
+      <div class="logo-circle">
+
+        <div class="logo-icon">
+
+          🤝
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <h1>SEVA SATHI</h1>
+
+    <p>Your Trusted Service Partner</p>
+
+  </div>
+
+  </div>
+
+  <!-- MAIN APP -->
+  <div id="app" class="hidden">
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+
+      <button id="menu-btn">
+        ☰
+      </button>
+
+      <h2>Seva Sathi</h2>
+
+      <button id="theme-toggle">
+        🌙
+      </button>
+
+    </header>
+
+    <!-- SIDEBAR -->
+    <aside id="sidebar">
+
+      <div class="sidebar-header">
+        <h2>Seva Sathi</h2>
+      </div>
+
+      <nav>
+
+        <button class="nav-link active">
+          Home
+        </button>
+
+        <button class="nav-link">
+          About
+        </button>
+
+        <button class="nav-link">
+          Contact
+        </button>
+
+      </nav>
+
+    </aside>
+
+    <!-- OVERLAY -->
+    <div id="overlay"></div>
+
+    <!-- MAIN CONTENT -->
+
+<main id="main-content">
+
+  <!-- ROLE SELECTION SCREEN -->
+
+  <section id="role-screen" class="screen active-screen">
+
+    <div class="welcome-box">
+
+      <h1>Welcome to Seva Sathi</h1>
+
+      <p>
+        Choose how you want to continue
+      </p>
+
+    </div>
+
+    <div class="role-cards">
+
+      <!-- CUSTOMER CARD -->
+
+      <div class="role-card customer-card">
+
+        <div class="role-icon">
+          👤
+        </div>
+
+        <h2>Customer</h2>
+
+        <p>
+          Find trusted helpers near you
+        </p>
+
+        <button class="select-role-btn" data-role="customer">
+          Continue as Customer
+        </button>
+
+      </div>
+
+      <!-- HELPER CARD -->
+
+      <div class="role-card helper-card">
+
+        <div class="role-icon">
+          🛠️
+        </div>
+
+        <h2>Helper</h2>
+
+        <p>
+          Offer services and earn money
+        </p>
+
+        <button class="select-role-btn" data-role="helper">
+          Continue as Helper
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+<!-- AUTH SCREEN -->
+
+<section id="auth-screen" class="screen">
+
+  <div class="auth-container">
+
+    <!-- BACK BUTTON -->
+
+    <button id="back-btn">
+      ← Back
+    </button>
+
+    <!-- AUTH HEADER -->
+
+    <h1 id="auth-title">
+      Welcome
+    </h1>
+
+    <p id="auth-subtitle">
+      Login or create your account
+    </p>
+
+    <!-- AUTH TABS -->
+
+    <div class="auth-tabs">
+
+      <button
+        id="login-tab"
+        class="auth-tab active-tab"
+      >
+        Login
+      </button>
+
+      <button
+        id="signup-tab"
+        class="auth-tab"
+      >
+        Signup
+      </button>
+
+    </div>
+
+    <!-- LOGIN FORM -->
+
+    <form id="login-form" class="auth-form active-form">
+
+      <div class="input-group">
+
+        <label>Email</label>
+
+        <input
+  type="email"
+  placeholder="Enter your email"
+  id="login-email"
+>
+
+      </div>
+
+      <div class="input-group password-group">
+
+        <label>Password</label>
+
+        <input
+          type="password"
+          placeholder="Enter password"
+          id="login-password"
+        >
+
+        <button
+          type="button"
+          class="toggle-password"
+          data-target="login-password"
+        >
+          👁️
+        </button>
+
+      </div>
+
+      <button type="submit" class="submit-btn">
+        Login
+      </button>
+
+      <p class="forgot-text">
+        Forgot Password?
+      </p>
+
+    </form>
+
+    <!-- SIGNUP FORM -->
+
+    <form id="signup-form" class="auth-form">
+
+      <div class="input-group">
+
+        <label>Full Name</label>
+
+      <input
+  type="text"
+  placeholder="Enter full name"
+  id="signup-name"
+>
+
+      </div>
+
+      <div class="input-group">
+
+        <label>Email</label>
+
+        <input
+  type="email"
+  placeholder="Enter email"
+  id="signup-email"
+>
+
+      </div>
+
+      <div class="input-group password-group">
+
+        <label>Password</label>
+
+        <input
+          type="password"
+          placeholder="Create password"
+          id="signup-password"
+        >
+
+        <button
+          type="button"
+          class="toggle-password"
+          data-target="signup-password"
+        >
+          👁️
+        </button>
+
+      </div>
+
+      <button type="submit" class="submit-btn">
+        Create Account
+      </button>
+
+    </form>
+
+  </div>
+
+</section>
+
+</main>
+
+    <!-- BOTTOM NAVIGATION -->
+    <nav class="bottom-nav">
+
+      <button class="bottom-item active">
+        🏠
+        <span>Home</span>
+      </button>
+
+      <button class="bottom-item">
+        🔍
+        <span>Explore</span>
+      </button>
+
+      <button class="bottom-item">
+        💬
+        <span>Chats</span>
+      </button>
+
+      <button class="bottom-item">
+        👤
+        <span>Profile</span>
+      </button>
+
+    </nav>
+
+  </div>
+
+<!-- TOAST MESSAGE -->
+
+<div id="toast"></div>
+
+  <!-- FIREBASE -->
+
+<script type="module" src="firebase.js"></script>
+
+<!-- APP JS -->
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
